@@ -1,0 +1,13 @@
+node_modules/
+.pnpm-store/
+.env
+.env.*
+!.env.example
+.vercel/
+coverage/
+*.log
+*.local.json
+output/
+tmp/
+partage-xdtn/
+xdtn-deploy.tar

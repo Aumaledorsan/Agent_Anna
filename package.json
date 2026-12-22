@@ -1,0 +1,19 @@
+{
+  "name": "anna-assistant",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Anna, secrétaire téléphonique personnelle de Jean-Philippe.",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "node --env-file-if-exists=.env src/local-server.js",
+    "check": "node --check src/anna.js && node --check api/health.js && node --check src/local-server.js && node --check src/gemini-live.js && node --check src/gemini-test.js"
+  },
+  "dependencies": {
+    "twilio": "^6.4.0",
+    "ws": "^8.23.2"
+  }
+}

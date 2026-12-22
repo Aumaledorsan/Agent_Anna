@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Anna — essai vocal local</title>
+<style>body{font:18px system-ui,sans-serif;background:#eef3f3;color:#193033;margin:0;padding:32px}main{max-width:650px;margin:8vh auto;background:#fff;border-radius:18px;padding:32px;box-shadow:0 12px 40px #0f392318}h1{font-size:42px;margin:0}small{color:#566e72}button{font:inherit;border:0;border-radius:8px;padding:14px 20px;margin:8px 8px 8px 0;cursor:pointer;background:#236c67;color:white}button:disabled{opacity:.45;cursor:default}#stop{background:#a7413c}#status{padding:16px;background:#eef3f3;border-radius:8px}li{margin:7px 0}</style></head>
+<body>
+  <main>
+    <h1>Anna</h1>
+    <p>Parle à Anna au micro et écoute sa réponse. Elle peut consulter Google Agenda et rechercher ou lire un e-mail dans Gmail à ta demande.</p>
+    <button id="start">Parler à Anna</button>
+    <button id="stop" disabled>Terminer</button>
+    <p id="status" role="status">Prête pour un essai de trois minutes maximum.</p>
+    <p>À essayer&nbsp;: «&nbsp;Qu’est-ce que j’ai de prévu aujourd’hui&nbsp;?&nbsp;» ou «&nbsp;Lis-moi ton dernier compte rendu envoyé par e-mail.&nbsp;»</p>
+  </main>
+  <script type="module" src="/voice-test.js"></script>
+</body>
+

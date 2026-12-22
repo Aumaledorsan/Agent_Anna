@@ -1,0 +1,5 @@
+{
+  "functions": {
+    "api/twilio-media.js": { "maxDuration": 300 }
+  }
+}
